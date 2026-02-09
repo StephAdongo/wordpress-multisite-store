@@ -1,0 +1,181 @@
+*** MIPL WC Multisite Sync Changelog ***
+
+2025-12-15 - version 1.4.0
+* Optimization order sync.
+* Optimization product stock sync.
+* Small fixes.
+
+
+2025-12-15 - version 1.3.9
+* Small fixes.
+
+
+2025-12-15 - version 1.3.8
+* Added product sync settings bi-directional.
+* Added automatic bi-directional product sync functionality using a cron scheduler.
+* Added generate an unavailable brand while synchronizing products.
+* Added SKU, Shipping Class, Title sync settings.
+* Disabled webhooks using synchronization settings.
+* Optimization product sync functionality.
+* Fixed duplicate image/gallary issue.
+* Small fixes.
+
+
+2025-10-12 - version 1.3.7
+* Small fixes.
+
+
+2025-09-15 - version 1.3.6
+* Added SKU mapping for products sync.
+
+
+2025-08-27 - version 1.3.5
+* Added product sync status filter.
+* Displayed product status in the admin listing.
+* Synced trashed products from subsite to mainsite.
+
+
+2025-08-15 - version 1.3.4
+* Small fixes.
+
+
+2025-06-16 - version 1.3.3
+* Small fixes.
+
+
+2025-06-04 - version 1.3.2
+* Fixed Missing categories Actions/Delete select.
+* Added missing Translation.
+* Fixed Coupon restore.
+* Fixed Customer sync on order place.
+* Added cURL lib check.
+* Small fixes.
+
+
+2025-05-29 - version 1.3.1
+* Fixed SSL check issue.
+* Fixed Attribute sync.
+* Add unsync product.
+* Small fixes.
+
+
+2025-05-12 - version 1.3.0
+* Added Products, Coupons, Customers and Orders in Manual Sync.
+* Updated Manual Sync to Main to Subsite & Subsite to Main.
+* Added Brands sync.
+* Added Brands in Coupon sync.
+* Added Attributes Sync.
+* Added Exclude option for Product sync.
+* Added Orders status sync to Subsite.
+
+
+2025-03-10 - version 1.2.0
+* Added Brands
+* Updated some settings
+* Fixed duplicate product sync issue.
+* Fixed variable product sync.
+* Security fixes
+
+
+2025-01-05 - version 1.1.7
+* Security fixes
+
+
+2025-01-05 - version 1.1.6
+* Security fixes
+
+
+2025-01-02 - version 1.1.5
+* Security fixes
+
+
+2024-06-15 - version 1.1.4
+* Small fixes
+
+
+2024-06-13 - version 1.1.3
+* Added subsite to mainsite product sync.
+* Added manual API keys setup.
+* Modified products sync on row and bulk action functionality.
+* Fixed order currency sync.
+* Added Misc setting for Connection timeout and http/non-SSL sites.
+* Applied translate js script text.
+* Small Fixes.
+
+
+2024-04-26 - version 1.1.2
+* Fixed Product Sync.
+* Small Fixes.
+
+
+2024-04-20 - version 1.1.1
+* Fixed product images sync issue.
+* Added synced product on create or update in new product editor.
+* Added sync product button in new product editor.
+
+
+2025-04-20 - version 1.1.0
+* Fixed new Products sync using SKU ID.
+* Small fixes.
+
+
+2024-04-16 - version 1.0.9
+* Fixed Products Sync using SKU ID.
+
+
+2024-03-24 - version 1.0.8
+* Added Products Bulk & Row action sync.
+* Added manual sync for Orders, Coupons, Customers.
+* Small fixes.
+
+
+2024-01-01 - version 1.0.7
+* Added Categories sync.
+* Added Product Reviews sync.
+* Fixed cross-sell and up-sell product setting issue.
+* Small fixes.
+
+
+2023-12-28 - version 1.0.6
+* Fixed stock reduce issue on block editor checkout order.
+* Fixed manually synced time.
+* Small fixes.
+
+
+2023-12-21 - version 1.0.5
+* Added SSL error notice.
+* Small fixes.
+
+
+2023-12-16 - version 1.0.4
+* Fixed WooCommerce activation message.
+* Fixed media size issue.
+* Fixed Coupon restore issue.
+* Fixed Product stock update on order.
+* Fixed Product images sync issue.
+* Update Webhooks.
+* Security fixes.
+
+
+2023-12-16 - version 1.0.3
+* Compatible with WooCommerce 8.3+
+* Update Webhooks.
+* Coupon exclude products.
+* Security fixes.
+
+
+2023-12-02 - version 1.0.2
+* Auto delete log using cron_schedules.
+* Fixed Webhooks.
+* Fixed order.updated webhook called multiple times.
+* Fixed cross-sells, up-sells products sync.
+* Small Fixes.
+
+
+2023-11-23 - version 1.0.1
+* Security fixes.
+
+
+2023-04-01 - version 1.0.0
+* Added Synchronize Products, Stock, Orders, Customers, Coupons.
+* Added Synchronize Logs.

@@ -1,0 +1,123 @@
+<?php
+/**
+ * The base configuration for WordPress
+ *
+ * The wp-config.php creation script uses this file during the installation.
+ * You don't have to use the website, you can copy this file to "wp-config.php"
+ * and fill in the values.
+ *
+ * This file contains the following configurations:
+ *
+ * * Database settings
+ * * Secret keys
+ * * Database table prefix
+ * * ABSPATH
+ *
+ * @link https://developer.wordpress.org/advanced-administration/wordpress/wp-config/
+ *
+ * @package WordPress
+ */
+
+// ** Database settings - You can get this info from your web host ** //
+/** The name of the database for WordPress */
+define( 'DB_NAME', 'wordpress_db' );
+
+/** Database username */
+define( 'DB_USER', 'wp_user' );
+
+/** Database password */
+define( 'DB_PASSWORD', '9288@gym' );
+
+/** Database hostname */
+define( 'DB_HOST', 'localhost' );
+
+/** Database charset to use in creating database tables. */
+define( 'DB_CHARSET', 'utf8mb4' );
+
+/** The database collate type. Don't change this if in doubt. */
+define( 'DB_COLLATE', '' );
+
+/**#@+
+ * Authentication unique keys and salts.
+ *
+ * Change these to different unique phrases! You can generate these using
+ * the {@link https://api.wordpress.org/secret-key/1.1/salt/ WordPress.org secret-key service}.
+ *
+ * You can change these at any point in time to invalidate all existing cookies.
+ * This will force all users to have to log in again.
+ *
+ * @since 2.6.0
+ */
+define( 'AUTH_KEY',         'Uqx_f0r)M|Ttn@,7 %<|$4Szalr|0j-_(?etHLUB4$t$ xJ$X/sH-x3C 4ou[7yT' );
+define( 'SECURE_AUTH_KEY',  '1qP{deAqGe+)JN_sqb9,3a8<dl]2lKTV=lMfggx8_`NMb`^>U5qu<Nw7ZNgLi|6c' );
+define( 'LOGGED_IN_KEY',    ';B0;7mZ18DX5Pt^g[-@7K.o+-I(M}o$ACu]6G;S6Vz~cYUXrV%>c5Ko+*,N;038I' );
+define( 'NONCE_KEY',        'VMi@2^Ud,3Jk<jV,0;-$Kr0AD2n9z+VtFDz}O%^9wG+ |Hdy9PDs]6 B;x2 :&FD' );
+define( 'AUTH_SALT',        'V;7X:XLHlVq.O^82UAzFT5Pjbn<8[D6Wdj;C8U8F-/~jrWU!K3rZR}]b$u2HJerD' );
+define( 'SECURE_AUTH_SALT', ']q0/%WXfP40Hwuv)(b1GV_IWjzl0Mr9iTP;!!+26sG%QHRd{lY86+dJ4@u{c58]&' );
+define( 'LOGGED_IN_SALT',   'aT<N8,ofc!VhjsrmC{|$A1>Ja u%(=lt+ maIwL^XBxT[F0iH&=6}A2R$qbFBX^n' );
+define( 'NONCE_SALT',       ';oNO2+7}Gh*i 1W6:s|!O^&.z6I ;Itw$l0,;R>S;u33#pQF!Wt;k?T~y~u_Bid;' );
+
+/**#@-*/
+
+/**
+ * WordPress database table prefix.
+ *
+ * You can have multiple installations in one database if you give each
+ * a unique prefix. Only numbers, letters, and underscores please!
+ *
+ * At the installation time, database tables are created with the specified prefix.
+ * Changing this value after WordPress is installed will make your site think
+ * it has not been installed.
+ *
+ * @link https://developer.wordpress.org/advanced-administration/wordpress/wp-config/#table-prefix
+ */
+$table_prefix = 'wp_';
+
+/**
+ * For developers: WordPress debugging mode.
+ *
+ * Change this to true to enable the display of notices during development.
+ * It is strongly recommended that plugin and theme developers use WP_DEBUG
+ * in their development environments.
+ *
+ * For information on other constants that can be used for debugging,
+ * visit the documentation.
+ *
+ * @link https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/
+ */
+define( 'WP_DEBUG', false );
+
+/* Add any custom values between this line and the "stop editing" line. */
+
+define('WP_ALLOW_MULTISITE', true);
+
+define( 'MULTISITE', true );
+define( 'SUBDOMAIN_INSTALL', false );
+define( 'DOMAIN_CURRENT_SITE', 'localhost' );
+define( 'PATH_CURRENT_SITE', '/' );
+define( 'SITE_ID_CURRENT_SITE', 1 );
+define( 'BLOG_ID_CURRENT_SITE', 1 );
+
+define('FS_METHOD', 'direct');
+
+define('DISALLOW_FILE_MODS', false);
+define('ALLOW_UNFILTERED_UPLOADS', true);
+
+define('WP_HTTP_BLOCK_EXTERNAL', false);
+define('WP_ACCESSIBLE_HOSTS', 'api.wordpress.org,*.bainstormforce.com');
+define('WP_REST_ALLOW_ALL_CORS' true);
+
+
+define('WP_DEBUG', true);
+define('WP_DEBUG_LOG', true);
+define('WP_DEBUG_DISPLAY', true);
+ini_set('display_errors', 1);
+/* That's all, stop editing! Happy publishing. */
+
+/** Absolute path to the WordPress directory. */
+if ( ! defined( 'ABSPATH' ) ) {
+	define( 'ABSPATH', __DIR__ . '/' );
+}
+
+/** Sets up WordPress vars and included files. */
+require_once ABSPATH . 'wp-settings.php';

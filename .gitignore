@@ -1,0 +1,34 @@
+# WordPress Core
+wp-admin/
+wp-includes/
+
+# WordPress config
+wp-config.php
+.htaccess
+
+# Uploads
+wp-content/uploads/
+
+# Cache
+wp-content/cache/
+wp-content/upgrade/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node / build files (if using Astra or page builders)
+node_modules/
+dist/
+
+# Vendor files
+vendor/
+
+# Environment files
+.env
+
+# Backup plugins
+wp-content/ai1wm-backups/
